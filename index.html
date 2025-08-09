@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumo Fofinho do Dia</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Comic Neue', cursive;
+            background-color: #fff5f5;
+            margin: 0;
+            padding: 20px;
+            color: #5a3d3d;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            border: 3px solid #ffb6c1;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        h1 {
+            color: #ff85a2;
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 0px #ffe5e5;
+            animation: bounce 2s infinite;
+        }
+        
+        .date {
+            text-align: center;
+            font-size: 1.2em;
+            color: #ff85a2;
+            margin-bottom: 30px;
+        }
+        
+        .timeline {
+            position: relative;
+            padding-left: 50px;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(to bottom, #ffb6c1, #ff85a2);
+            border-radius: 10px;
+        }
+        
+        .event {
+            position: relative;
+            margin-bottom: 25px;
+            padding: 15px;
+            background-color: #fff9f9;
+            border-radius: 15px;
+            border-left: 5px solid #ff85a2;
+            box-shadow: 3px 3px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .event:hover {
+            transform: translateY(-5px);
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .time {
+            font-weight: bold;
+            color: #ff85a2;
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .emoji {
+            margin-right: 10px;
+            font-size: 1.2em;
+            animation: wiggle 2s infinite;
+        }
+        
+        .details {
+            margin-left: 25px;
+        }
+        
+        .note {
+            background-color: #fff0f0;
+            padding: 15px;
+            border-radius: 15px;
+            margin-top: 20px;
+            border: 2px dashed #ffb6c1;
+        }
+        
+        .signature {
+            text-align: right;
+            font-style: italic;
+            margin-top: 30px;
+            color: #ff85a2;
+        }
+        
+        .decoration {
+            position: absolute;
+            opacity: 0.2;
+            z-index: -1;
+        }
+        
+        .heart {
+            color: #ff85a2;
+            font-size: 20px;
+            position: absolute;
+            animation: float 5s infinite ease-in-out;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(5deg); }
+            75% { transform: rotate(-5deg); }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(10deg); }
+        }
+        
+        .item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 8px;
+        }
+        
+        .item-emoji {
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Decorative elements -->
+        <div class="heart" style="top: 10px; left: 30px;">❤</div>
+        <div class="heart" style="top: 50px; right: 40px; animation-delay: 1s;">❤</div>
+        <div class="heart" style="bottom: 30px; left: 60px; animation-delay: 2s;">❤</div>
+        <div class="heart" style="bottom: 80px; right: 30px; animation-delay: 3s;">❤</div>
+        
+        <h1>📔 Resumo Fofinho do Dia</h1>
+        <div class="date">SEXTA-FEIRA, 08/07</div>
+        
+        <div class="timeline">
+            <div class="event">
+                <div class="time"><span class="emoji">⏰</span> 🕖 07h50 – Início da Matinal</div>
+            </div>
+            
+            <div class="event">
+                <div class="time"><span class="emoji">⏰</span> 🕗 08h10 – Encerramento da Matinal</div>
+            </div>
+            
+            <div class="event">
+                <div class="time"><span class="emoji">🔌</span> 🕗 08h50 – Aula Prática com Gide</div>
+                <div class="details">
+                    <div class="item"><span class="item-emoji">📏</span> Medição de resistência: colocar o multímetro na escala máxima.</div>
+                    <div class="item"><span class="item-emoji">📡</span> Medidor de diodo: o retificador usa um diodo para transformar corrente alternada em contínua; só conduz no sentido da seta, no contrário a corrente não passa.</div>
+                    <div class="item"><span class="item-emoji">💡</span> Diodo: componente semicondutor.</div>
+                    <div class="item"><span class="item-emoji">🔍</span> Teste de continuidade: usando o modo bip para verificar fios e interruptores.</div>
+                    <div class="item"><span class="item-emoji">🔄</span> Circuitos paralelos: precisam de nó de entrada e saída.</div>
+                    <div class="item"><span class="item-emoji">🌀</span> Bobina: gera campo magnético mais intenso.</div>
+                    <div class="item"><span class="item-emoji">⚙️</span> Relé: componente formado por bobina e contato.</div>
+                </div>
+            </div>
+            
+            <div class="event">
+                <div class="time"><span class="emoji">☕</span> 🕙 10h09 – Intervalo</div>
+            </div>
+            
+            <div class="event">
+                <div class="time"><span class="emoji">🔄</span> 🕥 10h30 – Retorno do intervalo</div>
+                <div class="details">
+                    <p>• CONTINUAÇÃO DA PRÁTICA</p>
+                    <div class="item"><span class="item-emoji">-</span> Explicação sobre por que correntes muito altas precisam de fios mais grossos.</div>
+                    <div class="item"><span class="item-emoji">🛠</span> Prática montada: 1 chave, 2 lâmpadas em paralelo, 1 diodo e 1 relé.</div>
+                </div>
+            </div>
+            
+            <div class="event">
+                <div class="time"><span class="emoji">☀️</span> PERÍODO DA TARDE:</div>
+                <div class="details">
+                    <div class="item"><span class="item-emoji">🍽</span> 🕛 12h00 – Almoço</div>
+                    <div class="item"><span class="item-emoji">⏰</span> 🕐 13h15 – Retorno</div>
+                </div>
+            </div>
+            
+            <div class="event">
+                <div class="time"><span class="emoji">📢</span> Recados Importantes:</div>
+                <div class="details">
+                    <div class="item"><span class="item-emoji">🕒</span> Permanecer no CT até 15h (máx. 17h com aviso a Cléber).</div>
+                    <div class="item"><span class="item-emoji">🚫</span> Proibido ligar carro ou moto.</div>
+                    <div class="item"><span class="item-emoji">✅</span> Liberados para resolver assuntos do HCNH.</div>
+                </div>
+            </div>
+            
+            <div class="event">
+                <div class="time"><span class="emoji">🔚</span> Fim do dia!</div>
+            </div>
+        </div>
+        
+        <div class="note">
+            Obrigado a todos que cooperaram durante essa semana de capitania 😊
+        </div>
+        
+        <div class="signature">
+            By: Willian e Gabriella 💖
+        </div>
+    </div>
+</body>
+</html>
